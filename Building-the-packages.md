@@ -27,5 +27,4 @@ MUST NOT be typed!
 		$ phing git
 		> phing git
 
-Please note that all generated files (ZIP library packages, PDF files, HTML files) are written to the
-`release` directory inside the repository's root.
+Please note that all generated files (ZIP package) are written to the `release` directory inside the repository's root.
