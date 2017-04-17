@@ -22,8 +22,6 @@ If your login module defines a custom URL to redirect to after logging in, let's
 <?php if (class_exists('SocialLoginHelperIntegrations')) echo SocialLoginHelperIntegrations::getSocialLoginButtons($this->successURL) ?>
 ```
 
-> **WARNING!** Replace `$this->successURL` with the actual variable name used by your module. Most likely it's something different. If unsure, check its documentation or consult its developer.
-
 If your login module _also_ defines a custom URL to redirect to if there's an error logging in, let's say `$this->failureURL`, modify the line above to read
 
 ```php
@@ -31,3 +29,23 @@ If your login module _also_ defines a custom URL to redirect to if there's an er
 ```
 
 > **WARNING!** Replace `$this->successURL` and `$this->failureURL` with the actual variable names used by your module. Most likely it's something different. If unsure, check its documentation or consult its developer.
+
+# Adding link / unlink buttons
+
+These buttons are normally rendered by injecting a sub-form into the com_users profile edit page. This is the best way to do it for Joomla's com_users. However, if you're using a different software for managing user profile editing you will need to do a template override and add the following code:
+
+```php
+<?php if (class_exists('SocialLoginHelperIntegrations')) echo SocialLoginHelperIntegrations::getSocialLinkButtons() ?>
+```
+
+If your third party software allows you to edit other users' profiles you will also need to pass the `JUser` object of the user account being edited. For example, if that object is in the `$this->user` variable you should change the line to:
+
+```php
+<?php if (class_exists('SocialLoginHelperIntegrations')) echo SocialLoginHelperIntegrations::getSocialLinkButtons($this->user) ?>
+```
+
+If, instead, you are only given a numeric user ID, let's say `$this->user_id`, you should instead pass `JFactory::getUser($this->user_id)`. Therefore the line above becomes:
+
+```php
+<?php if (class_exists('SocialLoginHelperIntegrations')) echo SocialLoginHelperIntegrations::getSocialLinkButtons(JFactory::getUser($this->user_id)) ?>
+```
