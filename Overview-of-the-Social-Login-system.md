@@ -24,3 +24,5 @@ You can find more information on setting up and using the Social Login extension
 
 * [[The system plugin]]
 * [[The Social Login plugins]]
+* [[Integrating with template overrides]]
+* [[Overriding the output]]
