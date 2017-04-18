@@ -1,0 +1,11 @@
+The system plugin `System - Akeeba Social Login` is responsible for loading the code of the social login system and rendering the necessary login and link / unlink buttons. It must be published for the Social Login system to work.
+
+Its options control the automatic button injection in specific pages. We strongly recommend using [[custom template overrides|Integrating with template overrides]] for optimal presentation.
+
+The options of the plugin are:
+
+**Login Modules' names**. Akeeba Social Login can inject the login buttons at the end of a login module's regular HTML output. However, it needs to know which modules are used for login. You can do that by giving a comma-separated list of Joomla! module names in this option, e.g. `mod_login, mod_myfancylogin` etc. The name of a module is the same as its folder name inside the site's `modules` folder. Set this option to `none` -or anything else that doesn't start with `mod_`- to disable this feature so that you can use [[custom template overrides|Integrating with template overrides]].
+
+**Add buttons to login page**. When enabled Akeeba Social Login will add social login buttons at the end of the HTML output of the Log In page of Joomla!'s com_users component. The aesthetic result may be a bit off since the buttons are rendered below the Forgot your username links. We recommend that you set this option off and use [[custom template overrides|Integrating with template overrides]] instead.
+
+**Add buttons to user account page**. When enabled the link / unlink buttons are added to the user account edit page as long as it's rendered by Joomla's com_users component. Adding extra field to that page requires injecting an XML form on the fly which is only possible through the plugin. Therefore we do not recommend turning this option off. However, if you do not want to allow users to link / unlink their Joomla! user account with their social media accounts OR if you have a third party extension handling the user profile and you want to use [[custom template overrides|Integrating with template overrides]] with it you can disable this option.
