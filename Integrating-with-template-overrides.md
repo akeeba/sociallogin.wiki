@@ -4,6 +4,16 @@ As noted in the [[overview|https://github.com/akeeba/sociallogin/wiki/Overview-o
 
 The method we strongly recommend is template overrides. If you are not sure what this means, check out [the official documentation on template overrides](https://docs.joomla.org/How_to_override_the_output_from_the_Joomla!_core). This page assumes you know how to use this fundamental Joomla! customisation feature.
 
+# A very important note on overrides
+
+You will see that all of the code snippets below start with the code `if (class_exists('SocialLoginHelperIntegrations'))`. While technically not necessary we **VERY STRONGLY** recommend that you always include it. This bit makes a big difference if the Akeeba Social Login system plugin is accidentally unpublished or Joomla! cannot load it (e.g. a file got deleted, wrong file permissions, ...).
+
+If that code bit is present and the system plugin cannot load properly or is disabled nothing will happen. You will simply not see the Social Login buttons.
+
+If, however, you do not include that but and the system plugin cannot load properly your site will die with an PHP Fatal Error. Usually this results in a blank page. Since there's a login module in most pages of your site _and your site's administrator login page_ this can lock you out of your site _until you disable all of your template overrides which include Social Login code_.
+
+For this reason we recommend that you'd better be safe than sorry and _always_ include that bit of code. Don't file a bug report about this because it is NOT a bug, it's how PHP works (when you ask it to use code which hasn't loaded it throws a Fatal Error because, well, _the code isn't loaded_, remember?).
+
 # Adding login buttons
 
 Login buttons need to be added to the login modules and the login pages of your site.
