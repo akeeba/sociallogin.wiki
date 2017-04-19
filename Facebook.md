@@ -1,6 +1,6 @@
 # Overview 
 
-The **Akeeba Social Login - Facebook integration** plugin allows user on your site to use their Facebook account to login or register a user account on yoru site.
+The **Akeeba Social Login - Facebook integration** plugin allows user on your site to use their Facebook account to login or register a user account on your site.
 
 # Setup on Facebook
 
