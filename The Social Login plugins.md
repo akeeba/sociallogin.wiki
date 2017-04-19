@@ -1,0 +1,15 @@
+Akeeba Social Login uses a number of Joomla! plugins in the `sociallogin` folder to implement the actual social login integrations. This makes it a very extensible and powerful solution. Its open API allows everyone to write custom login integration plugins to implement bespoke user authentication methods without having to wait for or pay the vendor (us) to implement support.
+
+### Watch out for the plugin access
+
+All of the plugins must be published with their Access set to `Public`.
+
+If you'd choose `Guest` then logged in users would be unable to link / unlink their accounts.
+
+If you'd choose any other Access option other than `Public` or `Guest` the login buttons would never appear. That would happen because you asked Joomla! to not load the plugins that show the login buttons unless the user is already logged in. But if the user is already logged in then the login buttons are never shown.
+
+If you felt offended by this explanation of the obvious please do try doing end user support for Free and Open Source Software. "Obvious" is not a universal constant.
+
+## Included plugins
+
+Please check the sidebar on this wiki.
