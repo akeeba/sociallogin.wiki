@@ -1,0 +1,21 @@
+### Introduction
+* [[Home page|Home]]
+* [[Overview|Overview of the Social Login system]]
+* [[Requirements and installation|Requirements, Installation and Updates]]
+
+### Plugin reference
+
+* [[System plugin|The system plugin]]
+* [[Social Login plugins - READ ME FIRST|The Social Login plugins]]
+    * [[Facebook]]
+    * [[Google]]
+
+### Integrating with your site
+* [[Template overrides|Integrating with template overrides]]
+* [[Customize the output|Overriding the output]]
+
+Building the packages
+
+GNU Free Documentation License
+
+
