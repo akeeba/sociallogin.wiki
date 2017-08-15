@@ -14,8 +14,8 @@
 * [[Template overrides|Integrating with template overrides]]
 * [[Customize the output|Overriding the output]]
 
-Building the packages
+### Advanced topics
 
-GNU Free Documentation License
+* [[Building the packages]]
 
 
