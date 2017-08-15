@@ -10,6 +10,12 @@ If you'd choose any other Access option other than `Public` or `Guest` the login
 
 If you felt offended by this explanation of the obvious please do try doing end user support for Free and Open Source Software. "Obvious" is not a universal constant.
 
+### Third party extension conflicts
+
+If you have a third party extension (typically: a security extension) which is triggered by failed logins you may experience errors when a user tries to log in with a social network account which isn't already linked to a user account. Disable failed login detection on your third party extension to fix this issue.
+
+If you are using **Admin Tools Professional** from our company (Akeeba Ltd) we recommend that you go to Extensions, Admin Tools, Web Application Firewall, Configure WAF, Joomla! Feature Hardening Options and set **Treat failed logins as security exceptions** to **No**. Moreover, if you are trying to log in as a Super User you will of course also need to set *Forbid frontend Super Administrator login* to *No*.
+
 ## Included plugins
 
 Please check the sidebar on this wiki.
