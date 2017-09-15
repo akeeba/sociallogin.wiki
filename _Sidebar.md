@@ -9,6 +9,7 @@
 * [[Social Login plugins - READ ME FIRST|The Social Login plugins]]
     * [[Facebook]]
     * [[Google]]
+    * [[Twitter]]
 
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
