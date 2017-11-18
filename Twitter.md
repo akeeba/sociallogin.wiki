@@ -21,6 +21,8 @@ In the page that appears find the _Consumer Key (API Key)_ and click the manage 
 * **Consumer Key (API Key)** This goes into the plugin's Twitter Client ID field.
 * **Consumer Secret (API Secret )** This goes into the plugin's Twitter Client Secret field.
 
+*IMPORTANT* If you want to allow people who have NOT already linked their Joomla! user account with their Twitter profile to log into your site and / or create a new user account you must follow the instructions in this paragraph. Edit your Twitter application and fill in _both_ the Privacy Policy and Terms of Service fields. Then first *save* the changes to your Twitter application, *then* edit it again. Go to the Permissions tab, scroll down and tick the "Request email addresses from users" box. Click on the Update Settings button to save your changes. Please note that if you do not that Twitter will not send the user's email to Joomla!, therefore logging in an unlinked account or creating a new user account will be impossible as in both cases the email address is required.
+
 # Plugin options
 
 **Twitter Client ID**
