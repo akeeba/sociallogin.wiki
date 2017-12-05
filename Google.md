@@ -10,33 +10,23 @@ Before you can use Google Login on your site you must create a Google API Projec
 
 Start by visiting the [Google APIs site](https://console.developers.google.com/projectselector/apis/library). In the popup dialog click on **Create a project**.
 
-![Google API Manager](images/google/api_manager.png)
-
 A popup opens. 
-
-![Create New App](images/google/new_project.png)
 
 In the popup enter a name for your API project. This is only visible to you. Next, press the **Create** link to create your API project.
  
- On the sidebar click on **Credentials**. Ignore the popup which, confusingly, is not actually a popup.
+On the sidebar (the "hamburger" menu) click on **Credentials**. Ignore the popup which, confusingly, is not actually a popup. Ignore it.
 
-![Product Setup](images/google/consent_setup.png)
+Click on the OAuth Consent Screen tab above it. This is where you set up the user-facing aspect of your login page.
 
-This is where you set up the user-facing aspect of your login page.
-
-Yuu need to fill in the **Product name shown to users** which is what their users see when they are logging in to your site. You also need to enter the **Homepage URL**, i.e. the address of your site.
+You need to fill in the **Product name shown to users** which is what their users see when they are logging in to your site. You also need to enter the **Homepage URL**, i.e. the address of your site.
 
 Keep in mind that you will eventually need to fill in the **Privacy policy URL**. You can use a free privacy policy generator tool to create one on your site.
 
 Finally click on the **Save** button at the bottom of that page to create the consent screen.
 
-![Product Setup](images/google/create_credentials.png)
+Now it will ask you what kind of credentials you want to create. If it doesn't, and you're back in the Credentials page, click on the _Create Credentials_ popup, then select _OAuth Client ID_.
 
-Back to the Credentials page, click on the _Create Credentials_ popup and select _OAuth Client ID_.
-
-![Product Setup](images/google/create_credentials2.png)
-
-Under *Application type* select *Web application.
+IN either case you see an *Application type* selection. Select *Web application*.
 
 Find the *Authorized redirect URIs* option. You will need to enter a URL in the form `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw` replacing `http://www.example.com` with the real URL of your site.
 
@@ -44,15 +34,9 @@ Now click the **Create** button.
 
 You will see your client ID and client secret. Note them down. You'll need to enter them in the plugin options later.
 
-![Product Setup](images/google/dashboard.png)
-
 Now click on the **Dashboard** link from the sidebar and then click on the **Enable API** link.
 
-![Enable API](images/google/enable_api.png)
-
 In the search bar type `google+ API` and then click on the **Google+ API** result.
-
-![Really Enable the API](images/google/really_enable.png)
 
 In the next page click on **Enable API** to confirm your choice.
 
@@ -66,6 +50,7 @@ Google is looking for an **exact match** of the redirect URL being sent to it by
 * If your site is accessible through multiple domain / subdomain names you will need to enter the URLs for each and every domain / subdomain. For example, if your site is available through example.com (without www in front!), www.example.com (with www in front) and www.example.net (different domain name, note it's .net instead of .com!) you will need to enter THREE URLs there, `http://example.com/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw`, `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw` and `http://www.example.net/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw`. Of course if you have HTTP and HTTPS on each domain you will need to also add the HTTPS versions of these three URLs for a total of _six (6)_ URLs.
 * If your site is installed in a subdirectory you must use the full path to your site. For example, if your site is installed in http://www.example.com/joomla the URL you need to enter here is `http://www.example.com/joomla/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw`
 * You CAN set up localhost URLs here to test this feature on your local development site. For example, if your site is installed in http://localhost/joomla_test you need to enter here is `http://localhost/joomla_test/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw`
+* You CAN NOT use a non-public top level domain such as `.dev` or `.web`. The only local testing option allowed by Google is `localhost`.
 * Your site MUST NOT convert these callback URLs to SEF URLs. The plugin itself is designed to never do that but some overzealous SEF / SEO plugins may end up doing that. If you get a message from Google about the callback URL not being allowed try disabling all SEO / SEF plugins on your site. If that helped please ask its developer to add an exception for com_ajax URLs (URLs to com_ajax must NEVER be translated to SEF format).
 
 # Plugin options
