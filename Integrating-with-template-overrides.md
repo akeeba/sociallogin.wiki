@@ -62,4 +62,4 @@ If, instead, you are only given a numeric user ID, let's say `$this->user_id`, y
 
 # Upgrading from version 1.x
 
-In version 1 the integrations class was named `SocialLoginHelperIntegrations`. In version it was namespaces and got renamed to `\Akeeba\SocialLogin\Library\Helper\Integrations`.
+In version 1 the Integrations class used to display buttons was named `SocialLoginHelperIntegrations`. In version 2.0.0 it was namespaced and got renamed to `\Akeeba\SocialLogin\Library\Helper\Integrations`. You will need to change your code, otherwise the buttons will not display at all.
