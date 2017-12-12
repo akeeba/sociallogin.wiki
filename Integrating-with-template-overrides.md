@@ -63,7 +63,3 @@ If, instead, you are only given a numeric user ID, let's say `$this->user_id`, y
 # Upgrading from version 1.x
 
 In version 1 the integrations class was named `SocialLoginHelperIntegrations`. In version it was namespaces and got renamed to `\Akeeba\SocialLogin\Library\Helper\Integrations`.
-
-Version 2.0.1 and later include a class alias which allows you to use the old class name. It's the same trick Joomla! uses to let you use its legacy class names, such as `JFactory`, even though they got namespaced and renamed. This class alias will be removed in version 3.0. This should give you enough time to update your template overrides.
-
-> *IMPORTANT*! Version 2.0.0 does not include the class alias. Therefore your SocialLogin buttons will disappear unless you either update to 2.0.1 or change your template overrides.
