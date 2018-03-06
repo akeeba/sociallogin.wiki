@@ -11,6 +11,7 @@
     * [[GitHub]]
     * [[Google]]
     * [[LinkedIn]]
+    * [[Microsoft Account]]
     * [[Twitter]]
 
 ### Integrating with your site
