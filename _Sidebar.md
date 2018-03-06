@@ -10,6 +10,7 @@
     * [[Facebook]]
     * [[GitHub]]
     * [[Google]]
+    * [[LinkedIn]]
     * [[Twitter]]
 
 ### Integrating with your site
