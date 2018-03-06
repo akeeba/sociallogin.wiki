@@ -4,7 +4,7 @@ The **Akeeba Social Login - GitHub integration** plugin allows user on your site
 
 # Setup on GitHub
 
-Before you can use Twitter login on your site you must create a GitHub "app". Even though it sounds scary, a GitHub App is simply a way for you to get a set of access codes which let you identify your site on GitHub.
+Before you can use GitHub login on your site you must create a GitHub "app". Even though it sounds scary, a GitHub App is simply a way for you to get a set of access codes which let you identify your site on GitHub.
 
 Start by visiting the Settings page of your user account or organization. Click **OAuth Apps** in the right hand sidebar.
 
@@ -12,7 +12,7 @@ In the new page enter an application name and description for your app. These ar
 
 In the Homepage URL field enter the URL to your site. Ideally, this should be a landing page explaining that you are asking for GitHub access to let your users log in and link to your privacy policy and / or terms of service pages if applicable.
 
-In the Authorization callback URL field use `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=github&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax`.
+In the Authorization callback URL field use `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=github&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=github&format=raw`.
 
 Click on **Register Application** to finish the sign up process.
 
