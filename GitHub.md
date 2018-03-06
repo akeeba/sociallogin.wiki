@@ -33,7 +33,7 @@ Enter the _Consumer Secret (API Secret)_ for your custom GitHub OAuth Applicatio
 When enabled allows users to log in despite not having linked their GitHub account to their site user account. Their GitHub account's email address must be the same as the email account they use on your site.
 
 **Create new user accounts**
-Creates a new Joomla! user when a user tries to log in via GitHub but there is no Joomla! user account associated with that email or GitHub User ID. If user registration is disabled no account will be created and an error will be raised. The new Joomla! user will have a username derived from the GitHub account's name, the same email address as the GitHub account and a long, random password (which the user can change once they have logged in). Set this to No to prevent creation of user accounts through Twitter login.
+Creates a new Joomla! user when a user tries to log in via GitHub but there is no Joomla! user account associated with that email or GitHub User ID. If user registration is disabled no account will be created and an error will be raised. The new Joomla! user will have a username derived from the GitHub account's name, the same email address as the GitHub account and a long, random password (which the user can change once they have logged in). Set this to No to prevent creation of user accounts through GitHub login.
 
 **Ignore Joomla! setting for creating user accounts**
 When both this option and the _Create new user accounts_ option above are enabled a new user will always be created, even if you have disabled user registration in the options of Joomla's Users page. This is useful to prevent anyone from registering to your site _unless_ they have a GitHub account.
