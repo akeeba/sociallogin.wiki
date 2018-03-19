@@ -6,6 +6,8 @@ _This feature is available since version 2.0.2._
 
 # Setup on LinkedIn 
 
+**DISCLAIMER**: This parts of our documentation describing the interaction with a third party service is for information purposes only. It should be treated as indicative and used at your own risk. Akeeba Ltd can only attest that this part of the documentation has been the faithful transcription of the steps we took _at the time of its writing_. We strongly recommend that you consult the documentation of the third party service for accurate instructions. Should the behavior of the third party service differ from what is published in our documentation you should consult the support of the third party service provider. Do not seek support from us for such matters; Akeeba Ltd cannot provide support for third party services, is not responsible for or notified about any changes in said services, nor is it obligated to update the documentation pursuant such changes.
+
 Before you can use LinkedIn login on your site you must create a LinkedIn "app". Even though it sounds scary, a LinkedIn App is simply a way for you to get a set of access codes which let you identify your site on LinkedIn.
 
 Start by logging in to LinkedIn.
