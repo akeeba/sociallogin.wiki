@@ -8,40 +8,26 @@ The **Akeeba Social Login - Facebook integration** plugin allows user on your si
 
 Before you can use Facebook Login on your site you must create a Facebook App. Even though it sounds scary, a Facebook App is simply a way for you to get a set of access codes which let you identify your site on Facebook.
 
-Start by visiting [Facebook For Developers site](https://developers.facebook.com/apps) and click the *+ Add New App* button on the search bar. 
+Start by visiting [Facebook For Developers site](https://developers.facebook.com/apps) and click My Apps, Add a New App next to the search at the top. 
 
-![Facebook For Developers](images/facebook/apps.png)
-
-A popup opens. 
-
-![Create New App](images/facebook/create_new_app.png)
-
-In the popup enter the following information:
+A popup opens. In the popup enter the following information:
 
 * **Display name**: When the visitors to your site click on Login with Facebook they will be told that an app by that name requires permission to see their full name and email address. It's a good idea to put the name of your site here.
 * **Contact email**: This is the email Facebook will use to contact you whenever there is an important reason. This is NOT visible to the visitors of your site. Enter the email address of the person who will be managing this site.
 
-Now press the blue **Create app ID** button at the bottom right of the popup dialog.
-
-![Product Setup](images/facebook/product_setup.png)
-
-In the *Product Setup* page you have several options. The first one is *Facebook Login*. To its right there's a *Getting Started* button. Click on it.
-
-Find the *Valid OAuth redirect URIs* option. You will need to enter a URL in the form `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=facebook&format=raw` replacing `http://www.example.com` with the real URL of your site.
-
-![Facebook Login setup](images/facebook/facebook_login_setup.png)
-
-Click on the blue *Save Changes* button to save the setup. Then click on the Settings link in the left hand sidebar.
-
-![Basic settings](images/facebook/basic_settings.png)
+Click on the Settings, Basic link on the left hand sidebar.
 
 In the **App Domains** page enter all of the domain names which are going to be used by your site. Please note that adding / removing the `www.` in front of the domain name counts as a different domain. So if your site is accessible as both `http://example.com` and `http://www.example.com` you must enter _both_ domain names here, i.e. `example.com` and `www.example.com`. These domains **must** match the domain names of the *Valid OAuth redirect URIs* option you set up in the previous step.
 
 After you're done click on the **Save Changes** button at the bottom of the page.
 
-Now click on the **Dashboard** link in the sidebar.
+On the left sidebar there's a Products header with a plus sign in a circle next to it. Click on the plus sign to add a product to your app. Find the *Facebook Login* item and click on *Set up*.
 
-![Basic settings](images/facebook/app_secret.png)
+Find the *Valid OAuth redirect URIs* option. You will need to enter a URL in the form `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=facebook&format=raw` replacing `http://www.example.com` with the real URL of your site.
+
+Click on the *Save Changes* button to save the setup. 
+
+Now click on the **Settings**, **Basic** link in the sidebar again.
 
 Note down the **App ID**. This is the **Facebook Application ID** you need to enter to the plugin on your site.
 
@@ -49,7 +35,7 @@ We need one more piece of information. Inside the *App Secret* area click on the
 
 **Tip**: You can always view the App ID and App Secret at any time by going to [Faceboook for Developers](https://developers.facebook.com/apps) and selecting your site's Facebook App.
 
-As an _optional_ step, we recommend adding a logo to your Facebook App, typically the logo of your site. This will be shown to your site's visitors and it's useful to let them understand that the login request does come from your site. It must be 1024 x 1024 pixels square. Click inside the *App Icon* image to select a new file. Finally click on *Save Changes* to save the new logo.
+As an _optional_ step, we recommend adding an App Icon to your Facebook App, typically the logo of your site. This will be shown to your site's visitors and it's useful to let them understand that the login request does come from your site. It must be 1024 x 1024 pixels square. Click inside the *App Icon* image to select a new file. Finally click on *Save Changes* to save the new logo.
 
 ## Making your application public
 
@@ -57,11 +43,7 @@ If you followed the instructions above you have a private application in "develo
   
 Start by visiting [Facebook For Developers site](https://developers.facebook.com/apps) and click on the title of your app. 
 
-![Facebook For Developers](images/facebook/find_your_app.png)
-
 From the sidebar click on **App Review**.
-
-![Facebook For Developers](images/facebook/app_review.png)
 
 Click the slider under "Make _Your App Name_ public?" to the Yes position.
 
