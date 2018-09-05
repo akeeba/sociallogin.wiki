@@ -1,3 +1,7 @@
+# WARNING - THIS DOCUMENTATION PAGE IS NO LONGER VALID
+
+Twitter [has changed the way to register apps](https://twittercommunity.com/t/keeping-things-safe-new-requirements-affecting-developers/109545/1). I don't have time to write new documentation. You're on your own.
+
 # Overview 
 
 The **Akeeba Social Login - Twitter integration** plugin allows user on your site to use their Twitter account to login or register a user account on your site.
