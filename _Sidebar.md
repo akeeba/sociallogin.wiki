@@ -17,6 +17,7 @@
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
 * [[Customize the output|Overriding the output]]
+* [[GDPR compliance]]
 
 ### Advanced topics
 
