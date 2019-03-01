@@ -2,7 +2,9 @@
 
 ## Requirements
 
-Check the download page for up-to-date requirements information.
+Check the [Releases page](https://github.com/akeeba/sociallogin/releases) for up-to-date requirements information. Newer versions of Social Login typically only support newer versions of Joomla! and PHP.
+
+As a rule of thumb we tend to support only the last two version families of Joomla! and non-EOL versions of PHP. It's recommended that you use the latest version of Joomla! and a fairly up-to-date (released the last 3 months) version of PHP for security reasons.
  
 ## Installation
 
