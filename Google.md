@@ -2,7 +2,9 @@
 
 The **Akeeba Social Login - Google integration** plugin allows user on your site to use their Google account to login or register a user account on your site.
 
-Please note that Google, GMail, Google+, YouTube and other Google properties have a unified login. Google uses the terms Google account and Google+ account interchangeably. 
+Please note that Google, GMail, YouTube and other Google properties have a unified login.
+
+Since January 2019 Google+ has become obsolete. This plugin was updated to use Google's OpenID implementation instead. First, this means that you need to update your Google API Project to use the People API instead of the new defunct Google+ API. Moreover, this means that the unique ID stored in the database for each user previously logged in with Google has changed. Google provides no upgrade path :frowning_face: Your users will have to log in with their username and password and then relink their accounts with Google. Yes, it sucks, we can't do anything about it; try complaining to Google and see if they care...
 
 # Setup on Google
 
@@ -38,11 +40,9 @@ You will see your client ID and client secret. Note them down. You'll need to en
 
 Now click on the **Dashboard** link from the sidebar and then click on the **Enable API** link.
 
-In the search bar type `google+ API` and then click on the **Google+ API** result.
+In the search bar type `People API` and then click on the **People API** result.
 
 In the next page click on **Enable API** to confirm your choice.
-
-A keen observer may have noticed that we enabled Google+ API access. This is required to read the name and email address of any Google account, no matter if they are using Google+ or not. That's because under the hood all Google accounts are Google+ accounts and they use the same API to deliver the basic account information.
 
 ## Useful information about the *Valid OAuth redirect URIs*
 
