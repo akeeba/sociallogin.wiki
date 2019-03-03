@@ -2,6 +2,7 @@
 * [[Home page|Home]]
 * [[Overview|Overview of the Social Login system]]
 * [[Requirements and installation|Requirements, Installation and Updates]]
+* [[How the login works and how to troubleshoot it]]
 
 ### Plugin reference
 
