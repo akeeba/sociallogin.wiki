@@ -68,7 +68,7 @@ Enter the App ID for your custom Facebook application here. See the previous sec
 Enter the App Secret for your custom Facebook application here. See the previous section for creating a Facebook App.
 
 **Allow social login to non-linked accounts**
-When enabled allows users to log in despite not having linked their Facebook account to their site user account. Their Facebook account's email address must be the same as the email account they use on your site and their account must be verified. A verified account means that Facebook has checked the validity of their email address OR phone number.
+When enabled allows users to log in despite not having linked their Facebook account to their site user account. Their Facebook account's email address must be the same as the email account they use on your site and they must have already verified it with Facebook.
 
 **Create new user accounts**
 Creates a new Joomla! user when a user tries to log in via Facebook but there is no Joomla! user account associated with that email or Facebook User ID. If user registration is disabled no account will be created and an error will be raised. The new Joomla! user will have a username derived from the Facebook login, the same email address as the Facebook account and a long, random password (which the user can change once they have logged in). Set this to No to prevent creation of user accounts through Facebook login.
@@ -77,7 +77,7 @@ Creates a new Joomla! user when a user tries to log in via Facebook but there is
 When both this option and the _Create new user accounts_ option above are enabled a new user will always be created, even if you have disabled user registration in the options of Joomla's Users page. This is useful to prevent anyone from registering to your site _unless_ they have a Facebook account.
 
 **Bypass user validation for verified Facebook users**
-_Only applies when creating new user accounts._ If the Facebook user trying to login is verified (Facebook has checked the validity of their email address OR phone number) the new user will be created active, without going through the Joomla! user account validation. This means that no account activation email will be sent to the user or the administrators of the Joomla! site.
+_Only applies when creating new user accounts._ If a Facebook user has verified their email address with the social network, this option is enabled and they try to use the Login with Facebook button _without_ having a Joomla! user account with the same email address a new Joomla user account will be created AND it will NOT go through Joomla's account verification (over email or manual authorization by an admin). This means that no account activation email will be sent to the user or the administrators of the Joomla! site. The account will be immediately activated and logged in.
 
 **Button styling**
 When enabled custom CSS for login, link and unlink button styling will be output to the page header. Disable this option if you intend to use your own CSS to style the buttons.
