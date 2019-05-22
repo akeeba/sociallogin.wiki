@@ -8,7 +8,7 @@ The **Akeeba Social Login - Twitter integration** plugin allows user on your sit
 
 Before you can use Twitter login on your site you must create a Twitter "app". Even though it sounds scary, a Twitter App is simply a way for you to get a set of access codes which let you identify your site on Twitter.
 
-Start by visiting the [Twitter apps page](https://apps.twitter.com/apps). Towards the top right, click on **Create New App**.
+Start by visiting the [Twitter apps page](https://developer.twitter.com/en/apps). Towards the top right, click on **Create New App**.
 
 In the new page enter a name and description for your app. These are show to your site's visitors. Choose something which explains to them that they are logging into your site.
 
