@@ -1,7 +1,3 @@
-# WARNING - THIS DOCUMENTATION PAGE IS NO LONGER VALID
-
-Twitter [has changed the way to register apps](https://twittercommunity.com/t/keeping-things-safe-new-requirements-affecting-developers/109545/1). I don't have time to write new documentation. You're on your own.
-
 # Overview 
 
 The **Akeeba Social Login - Twitter integration** plugin allows user on your site to use their Twitter account to login or register a user account on your site.
@@ -12,13 +8,13 @@ The **Akeeba Social Login - Twitter integration** plugin allows user on your sit
 
 Before you can use Twitter login on your site you must create a Twitter "app". Even though it sounds scary, a Twitter App is simply a way for you to get a set of access codes which let you identify your site on Twitter.
 
-Start by visiting the [Twitter apps page](https://apps.twitter.com/apps). Towards the top right of the page, click on **Create New App**.
+Start by visiting the [Twitter apps page](https://apps.twitter.com/apps). Towards the top right, click on **Create New App**.
 
 In the new page enter a name and description for your app. These are show to your site's visitors. Choose something which explains to them that they are logging into your site.
 
 In the website field enter the URL to your site. Ideally, this should be a landing page explaining that you are asking for Twitter access to let your users log in and link to your privacy policy and / or terms of service pages if applicable.
 
-In the Callback URL field use `http://www.example.com/index.php?option=com_ajax` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax`.
+In the Callback URL field use `http://www.example.com/index.php` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php`.
 
 Check the Developer Agreement checkbox and click on "Create your Twitter application".
 
