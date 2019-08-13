@@ -15,6 +15,8 @@ A popup opens. In the popup enter the following information:
 * **Display name**: When the visitors to your site click on Login with Facebook they will be told that an app by that name requires permission to see their full name and email address. It's a good idea to put the name of your site here.
 * **Contact email**: This is the email Facebook will use to contact you whenever there is an important reason. This is NOT visible to the visitors of your site. Enter the email address of the person who will be managing this site.
 
+If you see the "Select a Scenario" page check the box next to "Integrate Facebook Login". The scroll to the bottom and click the blue Confirm button.
+
 Click on the Settings, Basic link on the left hand sidebar.
 
 In the **App Domains** page enter all of the domain names which are going to be used by your site. Please note that adding / removing the `www.` in front of the domain name counts as a different domain. So if your site is accessible as both `http://example.com` and `http://www.example.com` you must enter _both_ domain names here, i.e. `example.com` and `www.example.com`. These domains **must** match the domain names of the *Valid OAuth redirect URIs* option you set up in the previous step.
