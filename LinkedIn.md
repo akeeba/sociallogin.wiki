@@ -18,11 +18,11 @@ Fill in the information requested by LinkedIn. All of the fields are required. T
 
 On the next page copy the Client ID and Client Secret. You will need to enter them in the plugin.
 
-Check the `r_basicprofile` and `r_emailaddress` boxes under Default Application Permissions. Both are required for using SocialLogin with LinkedIn.
-
 Under OAuth 2.0 find the the **Authorized Redirect URLs** field and enter a URL like `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw`. Remember to click on the **Add** button for LinkedIn to see the URL you have entered.
 
 Click on the Update button.
+
+Under Permissions you should be able to see the `r_liteprofile` and `r_emailaddress` items. Both are required for using SocialLogin with LinkedIn.
 
 Now go back to your site and edit the plugin.
 
