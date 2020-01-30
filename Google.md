@@ -12,19 +12,29 @@ Since January 2019 Google+ has become obsolete. This plugin was updated to use G
 
 Before you can use Google Login on your site you must create a Google API Project. Even though it sounds scary, a Google API Project is simply a way for you to get a set of access codes which let you identify your site on Google.
 
-Start by visiting the [Google APIs site](https://console.developers.google.com/projectselector/apis/library). In the popup dialog click on **Create a project**.
+Start by visiting the [Google APIs site](https://console.developers.google.com/projectselector/apis/library). 
 
-A popup opens. 
+From the top of the page click on the "Select a project" drop-down.
 
-In the popup enter a name for your API project. This is only visible to you. Next, press the **Create** link to create your API project.
+In the popup dialog click on **New Project**.
+
+A new page opens. Towards its top click on the **New Project** link (yes, yes, you already created on a New Project link but this is a different New Project link – ask Google, it doesn't make sense to me either!).
+
+A new page opens. 
+
+In this page enter a name for your API project. This is only visible to you. Next, press the **Create** link to create your API project.
  
-On the sidebar (the "hamburger" menu) click on **Credentials**. Ignore the popup which, confusingly, is not actually a popup. Ignore it.
+On the sidebar (the "hamburger" menu) click on **API and Services** to expand the menu, then click on **Credentials**. 
 
-Click on the OAuth Consent Screen tab above it. This is where you set up the user-facing aspect of your login page.
+If you are told that you need to select a project, look at the top of the page. Click on the "Select a project" drop-down and select the project you just created.
 
-You need to fill in the **Product name shown to users** which is what their users see when they are logging in to your site. You also need to enter the **Homepage URL**, i.e. the address of your site.
+Click on the Configure Consent Screen button. This is where you set up the user-facing aspect of your login page.
 
-Keep in mind that you will eventually need to fill in the **Privacy policy URL**. You can use a free privacy policy generator tool to create one on your site.
+For the User Type select External. This allows anyone with a Google account to log in to your site. Click on Create.
+
+You need to fill in the **Application Name** which is what their users see when they are logging in to your site. Fill out the rest of the information on the page with the following notes:
+* Authorized Domains must include the domain name(s) your site(s) are hosted on, without the www bit in front.
+* You must enter the Application Homepage Link, Application Privacy Policy Link and Application Terms of Service Link all of which must be different.
 
 Finally click on the **Save** button at the bottom of that page to create the consent screen.
 
