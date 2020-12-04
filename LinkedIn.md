@@ -12,17 +12,19 @@ Before you can use LinkedIn login on your site you must create a LinkedIn "app".
 
 Start by logging in to LinkedIn.
 
-Go to [My Applications](https://www.linkedin.com/secure/developer?newapp=) and click the **Create an application** button found in the page's header.
+Go to [My Applications](https://www.linkedin.com/developers/apps) and click the **Create app** button found in the page's header.
 
 Fill in the information requested by LinkedIn. All of the fields are required. This information is shown to your site's visitors. Choose something which explains to them that they are logging into your site. Click on Save.
 
-On the next page copy the Client ID and Client Secret. You will need to enter them in the plugin.
+On the next page click the Auth tab.
 
-Under OAuth 2.0 find the the **Authorized Redirect URLs** field and enter a URL like `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw`. Remember to click on the **Add** button for LinkedIn to see the URL you have entered.
+Under OAuth 2.0 Settings find the the **Authorized Redirect URLs** field and enter a URL like `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=linkedin&format=raw`. Remember to click on the **Add** button for LinkedIn to see the URL you have entered.
 
-Click on the Update button.
+Click on the Products tab. Add the "Sign In with LinkedIn" product.
 
-Under Permissions you should be able to see the `r_liteprofile` and `r_emailaddress` items. Both are required for using SocialLogin with LinkedIn.
+Wait until LinkedIn reviews your product addition. It usually takes a few minutes. You know it's done when you go back to the Auth tab and under the OAuth 2.0 Scopes you see both the `r_liteprofile` and `r_emailaddress` items. Both are required for using SocialLogin with LinkedIn.
+
+Go back to the Auth tab and copy the Client ID and Client Secret (you need to click the eye icon next to the latter to see it).
 
 Now go back to your site and edit the plugin.
 
