@@ -18,6 +18,16 @@ By default, the system plugin injects the Social Login buttons into two places, 
 
 > **ATTENTION!** We strongly recommend AGAINST using the automatic button injection, especially for the login modules. The automatic button injection is quite dumb, adding buttons at awkward positions unless you are making pretty basic use of the Joomla! built-in login modules. We instead recommend that you [[integrate with template overrides|Integrating with template overrides]].
 
+# Redirection after login
+
+After logging in you will be redirected to the _last_ page of the site you visited before logging in. This may be different than the page you are currently using the login buttons on. For example, if you opened five tabs, closed the last four and then used the social login button on the original tab you will NOT be redirected back to that page. You will be redirected to the page the last (fifth) tab had open. This is a limitation of social networks / third party authentication providers and the way Joomla's session works.
+
+You can override the login redirection location when using [[an integration with template overrides|Integrating with template overrides]]. However, if you have more than one places on the page where the social login buttons appear, only the last integration rendered by Joomla will be effective. Joomla does NOT necessarily render its components, modules and templates in the same order they are displayed. Components are rendered first, including their template overrides. Modules are rendered next, when the site's template is being parsed. The order they are rendered depends on the template's implementation. Buttons created through the system plugin are the last thing to happen. Always try to only display one login area. If that's not possible remember that this may cause redirection issues on your site.
+
+For further information please consult [issue #70](https://github.com/akeeba/sociallogin/issues/70) which gives deeper insight on the subject.
+
+Finally, do note that this is not a bug or something that can change. It's how Joomla and external services work.
+
 # Documentation of the extensions
 
 You can find more information on setting up and using the Social Login extensions in the following pages:
