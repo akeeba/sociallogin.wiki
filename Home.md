@@ -32,7 +32,7 @@ We kindly request that you do not file GitHub issues for generic support request
 
 If you have a suggestion for a feature which would benefit everyone file an issue and make your case about the feature you have in mind. Better yet, send in a PR with its implementation.
 
-If you have a suggestion about something which would benefit only you / your organization / a very limited number of people please get in touch with us through our site's Contact Us page. If it's an interesting project we may consider it. We have very limited time so we apologize in advance if we have to turn down your project.
+If you have a suggestion about something which would benefit only you / your organization / a very limited number of people we will probably reject it. We have very limited time so we apologize in advance if we have to turn down your project.
 
 ### Before you request an integration
 
@@ -83,17 +83,11 @@ Please DO NOT email us directly with requests. We won't reply to you. For you it
 
 ### In case of rejection
 
-If your request was rejected for any of the reasons marked as "HARD BREAK" that's the end of it. These are reasons we cannot objectively overcome. We cannot develop this plugin: not for free, not for a fee.
+If your request was rejected for any of the reasons marked as "HARD BREAK" that's the end of it. These are reasons we cannot objectively overcome. We cannot develop this plugin.
 
 If we rejected writing the integration plugin for any other reason it's because we believe that the resulting plugin would be frustrating to you and, most importantly, your site's visitors. This does not meet our quality criteria. As a result we do not want to put out name on it.
 
 We appreciate that you do not debate whether we can or should develop an integration we rejected for one of the listed reasons.
-
-### Paid development
-
-If you want us to create a plugin for a service that's not generally available or useful to many people (e.g. an SSO you are using in your organisation) we can consider a paid development project. Contact us for more information.
-
-Please note that we will generally not accept writing plugins for a fee that we have already rejected working on for free. The reasons we reject writing integrations for free imply that the limitations of the resulting plugin would be frustrating to you and, most importantly, _your site's visitors_. For example, you can only have Login with Instagram if someone has already created a Joomla user account and linked it to Instagram. If they just came to your site for the first time they won't be able to create a new user account using the Instagram login. As a result they'll think your site is broken and go away. If you are sure these limitations are acceptable to you do contact us and state your use case so we can discuss it further.
 
 ## For developers
 
