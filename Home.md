@@ -4,7 +4,7 @@ A social login solution for Joomla!
 
 ## What does it do?
 
-This solution lets users link their social media (Facebook, Google, GitHub, Twitter, ...) account to your site. Users can then log in using their social media account on your site. A typical use case for that is Facebook login.
+This solution lets users link their social media (Facebook, Google, GitHub, Twitter, ...) account to your site. Users can then log in using their social media account on your site. A typical use case for that is Facebook login, Twitter login, GitHub login and so on.
 
 Moreover, it allows new users to register to your site using their social media account. For example, someone can create a user account on your site using their Facebook login. This is faster for the user and easier for you, since the email address of the user has already been verified by the social network.
 
@@ -12,9 +12,11 @@ Finally, you can use the Social Login system to implement any kind of off-site a
 
 ## Why use social login on your site.
 
-Simply put: because it's easier for your target audience. Easy for the user = profit for the site.
+It's easier and more secure for your users.
 
-In this time and age it's more than likely that most of your users will have a social media account such as Facebook, Google or Twitter. It's also very likely that they are already logged into it constantly. Allowing them to register and / or log into your site with their social media account reduces user friction, making it easier to use your site therefore increasing engagement and, ultimately, revenue.
+Users are very likely to already have an account at a social media service such as Facebook or Twitter, or have a login with an Operating System provider such as Microsoft, Apple and Google. Users are likely to be already logged into one or more of these accounts already. Using them to logging into your site, or even create an account on your site, removes a lot of friction.
+
+Further to that, these accounts are also very likely to implement multi-factor authentication. This makes logging into them (and by extent, using the to log into your site) much more secure than the typical username and password authentication in Joomla.
 
 ## First steps
 
@@ -59,14 +61,15 @@ If any of these requirements are not met we cannot develop the plugin for free s
 
 Further reasons for rejecting the creation of an integration plugin are:
 
-1. There is not public API documentation. We cannot develop an integration if we are not told how to do it (HARD BREAK).
-1. The API requires libraries not readily available in PHP. In this case we can not objectively develop the integration (HARD BREAK).
-1. The social network and its API documentation are not available in English. We cannot use Google Translate or anything similar when developing an integration and we can't learn a new language to develop a new plugin (HARD BREAK).
-1. It's already considered and rejected [in a closed issue](https://github.com/akeeba/sociallogin/issues?q=is%3Aissue+is%3Aclosed). If we've already rejected it or removed it we won't even consider it again.
-1. The API is not accessible over HTTP requests (e.g. it's only available as a JavaScript library). A JavaScript-only API has performance and privacy issues we don't want associated with the mass distributed version of SocialLogin. 
-1. The API requires libraries with a minimum PHP requirement higher than that of SocialLogin itself. This is self-explanatory.
-1. The API is not open to the public including but not limited to requiring a fee or membership to a closed group (such as being employed by a specific company) to get API access. It should be self-explanatory: we cannot develop if we cannot get access to the API and we cannot provide integration instructions which require you to pay or otherwise be a member of a closed group to begin with.
-1. The social network requirements for the mandatory features can only be met if you apply for extended API access, subject to approval based on use case. In most cases logging into a site is not an acceptable reason to get extended API access. For example, that was the reason we removed the LinkedIn integration.
+1. The service is owned by company sanctioned by the European Union or the United States of America, or is otherwise affected by such sanctions (HARD BREAK).
+2. There is no public API documentation. We cannot develop an integration if we are not told how to do it (HARD BREAK).
+3. The API requires libraries not readily available in PHP. In this case we can not objectively develop the integration (HARD BREAK).
+4. The social network and its API documentation are not available in English. We cannot use Google Translate or anything similar when developing an integration and we can't learn a new language to develop a new plugin (HARD BREAK).
+5. It's already considered and rejected [in a closed issue](https://github.com/akeeba/sociallogin/issues?q=is%3Aissue+is%3Aclosed). If we've already rejected it or removed it we won't even consider it again (HARD BREAK).
+6. The API is not accessible over HTTP requests (e.g. it's only available as a JavaScript library). A JavaScript-only API has performance and privacy issues we don't want associated with the mass distributed version of SocialLogin (HARD BREAK). 
+7. The API requires libraries with a minimum PHP requirement higher than that of SocialLogin itself (HARD BREAK). This is self-explanatory.
+8. The API is not open to the public including but not limited to requiring a fee or membership to a closed group (such as being employed by a specific company) to get API access. It should be self-explanatory: we cannot develop if we cannot get access to the API and we cannot provide integration instructions which require you to pay or otherwise be a member of a closed group to begin with. We may consider this if you accept to pay the membership, development and maintenance cost for at least 5 years. 
+9. The social network requirements for the mandatory features can only be met if you apply for extended API access, subject to approval based on use case. In most cases logging into a site is not an acceptable reason to get extended API access. For example, that was the reason we had removed the LinkedIn integration for a while; when LinkedIn renegged on its policy we were able to reintroduce our integration.
 
 ### How to request an integration
 
@@ -87,7 +90,7 @@ If your request was rejected for any of the reasons marked as "HARD BREAK" that'
 
 If we rejected writing the integration plugin for any other reason it's because we believe that the resulting plugin would be frustrating to you and, most importantly, your site's visitors. This does not meet our quality criteria. As a result we do not want to put out name on it.
 
-We appreciate that you do not debate whether we can or should develop an integration we rejected for one of the listed reasons.
+We appreciate that you do not debate whether we can or should develop an integration we rejected for one of the listed reasons. If you disagree with our assessment you are free to develop it yourself or hire developers of your choosing to do so as long as your integration abides by the license of our software (GNU General Public License version 3, or at your option any later version published by the Free Software Foundation).
 
 ## For developers
 

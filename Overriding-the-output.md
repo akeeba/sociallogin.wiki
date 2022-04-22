@@ -2,6 +2,8 @@ Akeeba Social Login uses JLayout "micro-layouts" to render the login, link and u
 
 # Login buttons
 
+**The information on customising login buttons ONLY APPLIES TO JOOMLA 3**. Joomla 4 uses its own layouts to render additional login buttons. It does not use any layouts we ship with our software.
+
 Login buttons allow users to log into the site using their social media accounts. These buttons are rendered by two separate JLayouts, `akeeba.sociallogin.button` and `akeeba.sociallogin.buttons`. The former renders one button, the latter puts all of the individually rendered buttons into a unified output.
 
 ## The button layout
@@ -45,6 +47,8 @@ Link / unlink buttons allow users to link their Joomla! user accounts to their s
 Each plugin can have a special JLayout for rendering its own button. If a special JLayout is found it is used instead of the generic JLayout mentioned above. In the following sections we assume that you are using an integration called `mysocialnetwork`.
 
 ## Login button
+
+**LOGIN BUTTON LAYOUTS ARE ONLY AVAILABLE ON JOOMLA 3. THEY DO NOT EXIST FOR AND WILL NOT WORK WITH JOOMLA 4.**
 
 **What does it do**: This layout renders a single **login** button.
 

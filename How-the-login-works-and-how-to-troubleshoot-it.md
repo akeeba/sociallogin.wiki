@@ -1,6 +1,6 @@
 ## How to troubleshoot login errors
 
-First, please read this page in its entirety, from top to bottom. Afterwards, please read this troubleshooting section withotu skipping anything unless you are explicitly asked to do so. These instructions are important. If you file an issue without explicitly stating all the steps you've followed to troubleshoot your login issue you will not receive a reply.
+First, please read this page in its entirety, from top to bottom. Afterwards, please read this troubleshooting section without skipping anything unless you are explicitly asked to do so. These instructions are important. If you file an issue without explicitly stating all the steps you've followed to troubleshoot your login issue you will not receive a reply.
 
 ### Basic checks
 

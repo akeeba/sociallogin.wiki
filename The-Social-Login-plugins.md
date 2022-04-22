@@ -8,7 +8,7 @@ If you'd choose `Guest` then logged in users would be unable to link / unlink th
 
 If you'd choose any other Access option other than `Public` or `Guest` the login buttons would never appear. That would happen because you asked Joomla! to not load the plugins that show the login buttons unless the user is already logged in. But if the user is already logged in then the login buttons are never shown.
 
-If you felt offended by this explanation of the obvious please do understand that "obvious" is a term relative to your experience. Less experienced site integrators and site owners don't intuitively grasp these concepts. If you've learned how to drive you probably know what I mean; the first time you got into a car you most likely made it stall. Someone had to explain to you why it stalled or you kept trying and failing until you figured it out. Same concept here.
+If you felt offended by this explanation of the obvious please do understand that “obvious” is a term relative to your experience. We had to answer questions regarding this “obvious” point way too many times to consider it universally “obvious”. 
 
 ### Third party extension conflicts
 
