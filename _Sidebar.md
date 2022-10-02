@@ -9,6 +9,7 @@
 * [[System plugin|The system plugin]]
 * [[Social Login plugins - READ ME FIRST|The Social Login plugins]]
     * [[Apple]]
+    * [[Discord]]
     * [[Facebook]]
     * [[GitHub]]
     * [[Google]]
