@@ -15,7 +15,6 @@
     * [[Google]]
     * [[LinkedIn]]
     * [[Microsoft Account]]
-    * ❌ [[Twitter]] (discontinued)
 
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
@@ -26,4 +25,6 @@
 
 * [[Building the packages]]
 
+### Discontinued features
 
+* [[Twitter]]
