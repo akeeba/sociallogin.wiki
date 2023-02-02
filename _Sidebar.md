@@ -15,7 +15,7 @@
     * [[Google]]
     * [[LinkedIn]]
     * [[Microsoft Account]]
-    * [[Twitter]]
+    * ❌ [[Twitter]] (discontinued)
 
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
