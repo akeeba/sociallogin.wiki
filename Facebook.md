@@ -61,6 +61,15 @@ Facebook is looking for an **exact match** of the redirect URL being sent to it 
 * You CAN set up localhost URLs here to test this feature on your local development site. For example, if your site is installed in http://localhost/joomla_test you need to enter here is `http://localhost/joomla_test/index.php?option=com_ajax&group=sociallogin&plugin=facebook&format=raw`
 * Your site MUST NOT convert these callback URLs to SEF URLs. The plugin itself is designed to never do that but some overzealous SEF / SEO plugins may end up doing that. If you get a message from Facebook about the callback URL not being allowed try disabling all SEO / SEF plugins on your site. If that helped please ask its developer to add an exception for com_ajax URLs (URLs to com_ajax must NEVER be translated to SEF format).
 
+## App reviews and permissions
+
+Akeeba SocialLogin requires _both_ `email` _and_ `public_profile` permissions to work; these are the default permissions granted to a Facebook application. Whenever there is an app review you will be asked to verify each permission separately. Make sure you verify both permissions.
+
+If you are asked why these permissions are needed, here's why:
+
+* `email` Joomla! requires an email address to be provided for all of its user accounts, and that it is unique (not used by any other Joomla! user account on the site). SocialLogin needs to read the email address during login with Facebook time to enable the "Allow social login to non-linked accounts" and "Create new user accounts" settings. The email address will be collected even when these features are disabled, as doing otherwise would invalidate the Facebook login of existing users whenever you changed those settings.
+* `public_profile` is used to get the name of the user and their verification status, also used to enable the "Allow social login to non-linked accounts" and "Create new user accounts" settings. It's also what allows us to get a unique pseudonymous identifier which makes logging in with Facebook possible.
+
 # Plugin options
 
 **Facebook Application ID**
