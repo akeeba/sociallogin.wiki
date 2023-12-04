@@ -16,6 +16,7 @@
     * [[LinkedIn]]
     * [[Microsoft Account]]
     * [[Spotify]]
+    * [[Synology]]
 
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
