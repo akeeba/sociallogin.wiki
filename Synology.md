@@ -34,7 +34,7 @@ From the left hand sidebar, click on General Settings.
 
 If you do not have an LDAP controller on your network, or don't even know what that means, set the Account Type to “Domain/LDAP/Local”.
 
-Enter your Server URL, following [Synology's documentation](https://kb.synology.com/en-global/DSM/help/SSOServer/sso_server_general_setting?version=7). Remember that you may have to set up port forwarding on your Internet router. You will definitely need to set up Let's Encrypt as the SSO URLs can only be accessed over HTTPS. This part of the setup is beyond the scope of our doucmentation.
+Enter your Server URL, following [Synology's documentation](https://kb.synology.com/en-global/DSM/help/SSOServer/sso_server_general_setting?version=7). Remember that you may have to set up port forwarding on your Internet router. You will definitely need to set up Let's Encrypt as the SSO URLs can only be accessed over HTTPS. This part of the setup is beyond the scope of our documentation.
 
 Click on Apply.
 
@@ -44,7 +44,7 @@ Click on the OIDC tab in the main area.
 
 Check the Enable OIDC Server option.
 
-Make sure that the **Well-known URL** is populated. Copy that URL; you will need it later.
+Make sure the **Well-known URL** is populated. Copy that URL; you will need it later.
 
 Click on Save.
 
