@@ -16,8 +16,11 @@
     * [[Google]]
     * [[LinkedIn]]
     * [[Microsoft Account]]
+    * [[PayPal]]
     * [[Spotify]]
     * [[Synology]]
+    * [[Twitch]]
+    * [[Yahoo]]
 
 ### Integrating with your site
 * [[Template overrides|Integrating with template overrides]]
