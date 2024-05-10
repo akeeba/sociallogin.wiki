@@ -27,3 +27,27 @@ The options of the plugin are:
 **User Group when social network account is linked**. Optional. Users who have linked a social media account will be _dynamically_ added to this user group. “Dynamically” means that this connection is not recorded in the database. The user appears to be in that user group only throughout their session. This allows you to target modules, menu items etc only to users who have already linked their account to a SocialLogin provider.
 
 **User Group when social network account is NOT linked**. Optional. Users who have not yet linked a social media account will be _dynamically_ added to this user group. “Dynamically” means that this connection is not recorded in the database. The user appears to be in that user group only throughout their session. This allows you to target modules, menu items etc only to users who have not yet linked their account to a SocialLogin provider.
+
+### Using the dynamic user groups
+
+You may want to display or hide content depending on whether the currently logged-in user has linked their user account to a social login or not. For example, you may want to display some article or module content only to people who have used a social login. Or, you may want to display a Custom HTML module with a Call To Action only to people who have not yet linked their account to a social login. This is where this feature comes from.
+
+To use this feature, start by creating two user groups under the Public level:
+* **With SocialLogin**
+* **Without SocialLogin**
+
+Then, create two new Access Levels
+* **With SocialLogin** selecting only the `With SocialLogin` group
+* **Without SocialLogin** selecting only the `Without SocialLogin` group
+
+You can now assign any kind of Joomla! content to either of these Access Levels to control when it's show based on whether the user has a social login linked to their user account.
+
+Since users are assigned a user _group_ depending on whether they are linked to a social login, you can do even more advanced stuff. These groups work just like any other Joomla user group. They can be assigned permissions, and these permissions will be applied to the user logged into the site.
+
+It's easier to understand with an example.
+
+Let's say you only want users who have a social login linked to their user account be able to post comments with [Akeeba Engage](https://github.com/akeeba/engage). No problem! Go to Components, Akeeba Engage, Options, Permissions. Click on the `With SocialLogin` group and set Comment to Allowed. Assuming that your other regular user groups (e.g. Public, Registered etc) have Comment set to Inherit you have now limited comments to users who have a social login linked to their account. 
+
+But, wait! We need to communicate that to the user. That's easy! Create a new Custom HTML module with a message to the tune of "You need to link your account to a social login to be able to comment.". Set its Access to `Without SocialLogin` and its Position to `engage-before-reply`. People who have not yet linked their account to a social login will see this message. You can include a link to their User Profile page to help them figure out what to do next. People who have already linked their account to a social login will NOT see this message; they will just see the reply area.
+
+As you can see, dynamic user groups is an extremely powerful feature which allows the kind of site customisation that would otherwise require tons of layout overrides and custom coding. No need for that nonsense; we just manipulate Joomla! ever so slightly (about 100 lines of PHP code, really!) to unleash the powerful potential of Joomla's core access control features. They sky's the limit!
