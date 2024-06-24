@@ -98,3 +98,6 @@ When enabled custom CSS for login, link and unlink button styling will be output
 
 **Icon class**
 The icon CSS class to use in the login, link and unlink buttons. Useful to use an icon font such as FontAwesome or Glyphicons to render the logo. If it's left empty, a simple key icon will be used.
+
+**Login buttons can be shown in**
+In which part(s) of your site do you want to allow showing the Social Login buttons? For more information on how this feature works please consult [the “Hiding in the frontend or backend” documentation page](Hiding-in-the-frontend-or-backend).
