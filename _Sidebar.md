@@ -30,6 +30,7 @@
 ### Advanced topics
 
 * [[Building the packages]]
+* [[Hiding in the frontend or backend]]
 
 ### Discontinued features
 
