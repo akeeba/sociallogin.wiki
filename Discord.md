@@ -57,3 +57,6 @@ _Only applies when creating new user accounts._ When enabled the new user will b
 
 **Button styling**
 When enabled custom CSS for login, link and unlink button styling will be output to the page header. Disable this option if you intend to use your own CSS to style the buttons.
+
+**Login buttons can be shown in**
+In which part(s) of your site do you want to allow showing the Social Login buttons? For more information on how this feature works please consult [the “Hiding in the frontend or backend” documentation page](Hiding-in-the-frontend-or-backend).
