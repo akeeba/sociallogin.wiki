@@ -18,4 +18,13 @@ Think very hard whether you have a use case like this. If this is the case, you 
 
 ## Joomla's Shared Sessions and this feature
 
+If you have enabled Joomla's Shared Sessions feature in its Global Configuration page then the “Login buttons can be shown in” feature in your SocialLogin plugins is largely irrelevant.
+
+When Shared Sessions is enabled, users who have login access to both the frontend and the backend of your site will be logged into _both_ the frontend _and_ the backend of the site _simultaneously_ when they log into either side of your site.
+
+For example, let's say that you have a Manager user who logs into your site with Login with Facebook. Let's also say that you have edited the “Akeeba Social Login - Facebook integration” plugin, setting its “Login buttons can be shown in” option to Frontend. This Manager user can go to the frontend of your site, log in with Facebook, then go to `/administrator`… and they are already logged into the backend of the site – even though you are not showing the Login with Facebook button in the backend login page.
+
+This is neither a bug, nor something which can be addressed in any way. It is the way Joomla's Shared Sessions feature is designed to work. It does exactly the same thing with any login method e.g. password login, login with passkey, etc. If you do not want this behaviour you will have to disabled the Shared Sessions feature in Joomla's Global Configuration.
+
 ## Why it's NOT a security-relevant feature
+
