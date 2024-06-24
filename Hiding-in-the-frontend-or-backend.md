@@ -26,5 +26,26 @@ For example, let's say that you have a Manager user who logs into your site with
 
 This is neither a bug, nor something which can be addressed in any way. It is the way Joomla's Shared Sessions feature is designed to work. It does exactly the same thing with any login method e.g. password login, login with passkey, etc. If you do not want this behaviour you will have to disabled the Shared Sessions feature in Joomla's Global Configuration.
 
-## Why it's NOT a security-relevant feature
+## Why it's NOT a security- or privacy-relevant feature
 
+Hiding the login buttons from the frontend or backend of your site _is NOT_ a security- or privacy-relevant feature. It's merely a preference. We will explain why below.
+
+### Security
+
+The third party services SocialLogin integrates with are more secure than Joomla! when it comes to logging a user in. Some of these services can be configured to not even allow password authentication (e.g. Microsoft accounts), always using a form of very strong authentication such as dedicated smartphone applications, or passkeys. Those which do allow password authentication have additional login protections ranging from standard Multi-factor Authentication methods (authenticator code, code by email / text, code in an application, push notifications in an application, passkeys, …) to more sophisticated account protection methods e.g. additional verification based on geographic, browser, or behavioural signals. Therefore, they at least equal and usually surpass the protection offered by Joomla! itself when it comes to fraudulent login prevention.
+
+The link between a third party service SocialLogin integrates with and your site is very secure as well. It is based on OAuth2 which implements a three party verification scheme. The remote end verifies that your site's request is legitimate, then verifies that the user's login is legitimate, then asks the user for explicit consent, then your site verifies the request received from the user's browser with the remote end. All this happens over encrypted web traffic (HTTPS) with full validation of the TLS certificates of your site and the remote end by the other end, and the user's browser. The result is NOT a personal identifier itself; it is a temporary, short-lived token used by your site to retrieve the user's identity information from the remote end. This identity information is compared with the identity information which was stored when the user first linked the third party service with SocialLogin. Only then the user is logged in. This is a very strong form of identity verification, far surpassing what password login can possibly do.
+
+All that means that logging into your site with SocialLogin is _far more secure_ than password authentication in Joomla!, and at the same security level as logging into your site with a passkey.
+
+Therefore, there is no security reason for disabling SocialLogin plugins from the backend login page.
+
+### Privacy
+
+There is a common misconception about the privacy of social login buttons, typically stemming from the fact that most other developers cheap out and use privacy-invasive JavaScript to implement similar features. Not us!
+
+When SocialLogin displays the login buttons there is _no communication whatsoever_ with the remote service. Not from the frontend of your site (browser), not from the backend of your site (server). The login buttons **ARE NOT** implemented in JavaScript using the third party's privacy-invasive libraries. They are simple HTML links styled as buttons. Even the icons are stored on your own server for maximum privacy. Information is exchanged with the remote end only when one of these buttons is linked. This is far harder for us to do than just chucking a piece of JavaScript onto the page, but we're here to do things the right way, not the easy way. Therefore, merely displaying the login buttons does not have any effect on your privacy.
+
+When you are logging into your site with SocialLogin the remote end _does NOT_ know if it's a frontend or backend login. You are logging your user account kept with that remote provider into a specific API application the site has created with this provider using a specific URL which essentially only divulges the domain name of the site (which the remote end already knows, as it is part of the API application information). That's all the information the remote end needs and does receive. If you are not happy even with this minimal amount of information, you shouldn't be using SocialLogin at all.
+
+Therefore, there is no privacy reason for disabling SocialLogin plugins from the backend login page.
