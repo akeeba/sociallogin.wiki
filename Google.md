@@ -92,3 +92,6 @@ When enabled custom CSS for login, link and unlink button styling will be output
 The icon CSS class to use in the login, link and unlink buttons. Useful to use an icon font such as FontAwesome or Glyphicons to render the logo. If it's left empty, a PNG image with the Google logo will be used instead.
 
 > **ATTENTION!** Google branding guidelines demand that you use the colorful G logo in a square white background. Using an icon font may violate Google's requirements and, in extreme cases, make you lose the ability to login through Google.
+
+**Login buttons can be shown in**
+In which part(s) of your site do you want to allow showing the Social Login buttons? For more information on how this feature works please consult [the “Hiding in the frontend or backend” documentation page](Hiding-in-the-frontend-or-backend).
