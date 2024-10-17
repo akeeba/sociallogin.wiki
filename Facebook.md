@@ -29,6 +29,10 @@ Find the *Valid OAuth redirect URIs* option. You will need to enter a URL in the
 
 Click on the *Save Changes* button to save the setup. 
 
+Click on the **Settings**, **Advanced** link in the sidebar again.
+
+Scroll to the **Security** section, and make sure the **Require App Secret** toggle is **disabled**.
+
 Now click on the **Settings**, **Basic** link in the sidebar again.
 
 Note down the **App ID**. This is the **Facebook Application ID** you need to enter to the plugin on your site.
