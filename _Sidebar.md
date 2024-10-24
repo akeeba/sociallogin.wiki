@@ -11,6 +11,7 @@
 * [[Social Login plugins - READ ME FIRST|The Social Login plugins]]
     * [[Amazon]]
     * [[Apple]]
+    * [[Auth0]]
     * [[Discord]]
     * [[Facebook]]
     * [[GitHub]]
