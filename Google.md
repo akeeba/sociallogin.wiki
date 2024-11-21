@@ -44,6 +44,8 @@ IN either case you see an *Application type* selection. Select *Web application*
 
 Find the *Authorized redirect URIs* option. You will need to enter a URL in the form `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=google&format=raw` replacing `http://www.example.com` with the real URL of your site.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Now click the **Create** button.
 
 You will see your client ID and client secret. Note them down. You'll need to enter them in the plugin options later.
