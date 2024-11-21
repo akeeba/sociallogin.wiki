@@ -22,6 +22,8 @@ On the side menu click on OAuth2, General and then on the **Add Redirect** butto
 
 The redirect URL you need to enter is your site's base URL plus `index.php?option=com_ajax&group=sociallogin&plugin=discord&format=raw`.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 For example, if your site's base URL is `https://www.example.com/foobar` your redirect URL is `https://www.example.com/foobar/index.php?option=com_ajax&group=sociallogin&plugin=discord&format=raw`.
 
 **IMPORTANT!** Discord considers `http://` and `https://` as well as the non-www and www domain names (e.g. `example.com` and `www.example.com`) to be **different** for the purpose of a redirection URL. If you can access your site as both HTTP and HTTP and as both non-www and www you will need to enter a total of four (4) redirection URLs. Same goes if your site is accessible over multiple subdomains or domains.
