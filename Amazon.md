@@ -35,6 +35,8 @@ In the Allowed Origins enter the URL of your site, e.g. `https://www.example.com
 
 In the Allowed Return URLs enter `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=amazon&format=raw` where `http://www.example.com` MUST be replaced with your site's URL.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Click on Save
 
 You are still on the Web Settings tab. Copy the Client ID into the plugin's Amazon Client ID field.
