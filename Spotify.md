@@ -18,6 +18,8 @@ In the Website field enter the URL to your site. Ideally, this should be a landi
 
 In the Redirect URI field use `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=spotify&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=spotify&format=raw`.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Now you are in the Spotify app page.
 
 At the top right, click on Settings.
