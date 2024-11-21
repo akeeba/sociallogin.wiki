@@ -57,6 +57,8 @@ From the toolbar at the top of the main page area select New registration. Here 
 
 Note that the `/aksociallogin_finishLogin/microsoft.raw` in the URL is a _magic route_ handled by the SocialLogin system plugin. You do not need to and **MUST NOT** create any menu item with the alias `aksociallogin_finishLogin` in any of your menus.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Now click on the blue Register button at the bottom of the page. You will see a page like the following:
 
 [[images/microsoft/ms_app_registration.png]]
