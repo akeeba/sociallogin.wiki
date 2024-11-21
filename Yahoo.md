@@ -15,7 +15,7 @@ Click on Create an App
 * Application Name: your site's name
 * Description: your users will see that when logging in
 * Homepage URL: The URL to your site, e.g. `https://www.example.com`
-* Redirect URI(s):Enter `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=yahoo&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=yahoo&format=raw`.
+* Redirect URI(s):Enter `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=yahoo&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=yahoo&format=raw`. ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
 * OAuth Client Type: Confidential Client
 * API Permissions: OpenID Connect Permissions
     * Email: check
