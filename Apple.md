@@ -81,6 +81,8 @@ There are two text areas:
 * Domains and Subdomains. Comma separated list of domains and subdomains e.g. `example.com, www.example.com`
 * Return URLs. Comma separated list of authorized return URLs, one for _each_ subdomain defined above, in the form of `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=apple&format=raw`
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Click Next, then Done.
 
 Click on the Continue button towards the top right.
