@@ -16,6 +16,8 @@ Name: your site's name
 
 OAuth Redirect URLs: Enter `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=twitch&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=sociallogin&plugin=twitch&format=raw`. Then click on Add.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Category: Website integration
 
 Client type: Confidential
