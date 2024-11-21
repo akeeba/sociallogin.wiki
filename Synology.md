@@ -64,6 +64,8 @@ Enter an Application Name, e.g. the name of your site.
 
 In the Redirect URI use `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=synology&format=raw` where `http://www.example.com` MUST be replaced with your site's URL.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Click on Done.
 
 Double-click on the application you created.
