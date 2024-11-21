@@ -36,6 +36,8 @@ Click on Add another URL
 
 Enter `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=paypal&format=raw` where `http://www.example.com` MUST be replaced with your site's URL. For example, if your site is accessible at `http://www.abrandnewsite.com/mysite` then the Callback URL field must be `http://www.abrandnewsite.com/mysite/index.php?option=com_ajax&group=paypal&plugin=twitch&format=raw`. Click on Save under the URL you entered.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Under Information requested from customers select Full Name, Email, and PayPal account ID (payer ID).
 
 Enter the URLs to the pages of your site in the Privacy Policy and User Agreement URL fields.
