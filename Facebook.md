@@ -27,6 +27,8 @@ On the left sidebar there's a Products header with a plus sign in a circle next 
 
 Find the *Valid OAuth redirect URIs* option. You will need to enter a URL in the form `http://www.example.com/index.php?option=com_ajax&group=sociallogin&plugin=facebook&format=raw` replacing `http://www.example.com` with the real URL of your site.
 
+ℹ️ **Pro Tip**. If you are not sure what the URL looks like, in newer versions of SocialLogin you can find that URL in the plugin configuration page itself. It is displayed as “Callback URL”.
+
 Click on the *Save Changes* button to save the setup. 
 
 Click on the **Settings**, **Advanced** link in the sidebar again.
