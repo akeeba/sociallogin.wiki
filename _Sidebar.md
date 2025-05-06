@@ -18,7 +18,6 @@
     * [[Google]]
     * [[LinkedIn]]
     * [[Microsoft Account]]
-    * [[PayPal]]
     * [[Spotify]]
     * [[Synology]]
     * [[Twitch]]
