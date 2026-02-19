@@ -8,7 +8,7 @@ The **Akeeba Social Login - GitHub integration** plugin allows user on your site
 
 Before you can use GitHub login on your site you must create a GitHub "app". Even though it sounds scary, a GitHub App is simply a way for you to get a set of access codes which let you identify your site on GitHub.
 
-Start by visiting the Settings page of your user account or organization. Click **OAuth Apps** in the right hand sidebar.
+Start by visiting the Settings page of your user account or organization. Click on **Developer Settings**, **OAuth Apps** in the right hand sidebar.
 
 In the new page enter an application name and description for your app. These are shown to your site's visitors. Choose something which explains to them that they are logging into your site.
 
