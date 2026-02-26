@@ -1,6 +1,15 @@
 # Overview
 
+🚨🚨🚨 **DEPRECATED – DO NOT USE** 🚨🚨🚨
+
 The **Akeeba Social Login - Spotify integration** plugin allows user on your site to use their Spotify account to login or register a user account on your site.
+
+> [!IMPORTANT]
+> Spotify [announced](https://developer.spotify.com/blog/2026-02-06-update-on-developer-access-and-platform-security) that starting March 6th, 2026 it is making changes to its Developer mode. One of the most important changes is that only up to **5 (five) users** can be linked to an application. In other words, this makes it completely useless for the purposes of logging in your users to your site.
+> 
+> Taking into consideration that existing applications will continue –at least for a short while– allow existing users to be linked to them above the hard limit of 5 users we will maintain this integration until at least June 6th, 2026 **WITHOUT PROVIDING ANY SUPPORT FOR IT** and solely for the purpose of migrating your users off of logging in with Spotify. This integration will be removed altogether from SocialLogin at some point after this cut-off date.
+> 
+> Kindly note that the change was effected by Spotify, not us. We were just as surprised as you were to find out about it. We have no control over what an unaffiliated business decides to do with their service, nor are we blessed with the gift of telling the future. There is nothing we can reasonably do to help you, nor could we have predicted Spotify would pull the rug from under all of us. If you're angry, talk to Spotify. Thank you for your understanding.
 
 # Setup on Spotify
 
