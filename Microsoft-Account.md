@@ -11,7 +11,7 @@ _This feature is available since version 2.0.2._
 Starting mid-2020, Microsoft offers two ways to implement the login with a Microsoft Account. Both ways require creating a free of charge application in Microsoft's cloud services.
 
 * **Live SDK App** This method is _deprecated_. You can no longer create a new Live SDK application unless you had already created one in the past.
-* **Microsoft Azure Active Directory (AD) App**. This is the new method. You create an application through the Microsoft Azure Portal.
+* **Microsoft Azure Entra ID App** (formerly Microsoft Azure Active Directory). This is the new method. You create an application through the Microsoft Azure Portal.
 
 **If you were using this plugin before and it suddenly stopped working for you after upgrading** please edit the plugin and change the Application type to Live SDK, then click on Save & Close.
 
@@ -37,7 +37,7 @@ Under Application Type select Live SDK.
 
 In the Microsoft Live SDK App Client ID field enter the Application ID you copied above. Likewise, in the Microsoft Live SDK App Secret field enter the Application Secret you copied above.
 
-### Microsoft Azure Active Directory (AD)
+### Microsoft Azure Entra ID (formerly Azure Active Directory)
 
 First, go to the [Microsoft Azure Portal](https://portal.azure.com/). You can log into the Azure Portal with any Microsoft account, be it personal, one provided by your organization/school or one you created with Microsoft 365 (formerly Office 365).
 
@@ -45,9 +45,9 @@ You can check which account you are logged in from the top right corner of the P
 
 Azure has different "directories". If you have a personal account you already have a default directory and you can skip the rest of this paragraph. If you have an organization account or are otherwise an administrator to more than one Azure tenants you may have multiple directories you can access. Click on your account at the top right of the page. Please choose the directory you want to create the application in using the Switch directory link.
 
-At the top of the page there is a search box. Click on it and type `Azure Active Directory` in it. Click on the Azure Active Directory under Services in the search results.
+At the top of the page there is a search box. Click on it and type `Microsoft Entra ID` in it. Click on the Microsoft Entra ID entry under Services in the search results.
 
-In the new page, from the left hand side, select App Registrations under Management.
+In the new page, from the left hand side, select App Registrations under Manage.
 
 From the toolbar at the top of the main page area select New registration. Here are the options you need to provide:
 
