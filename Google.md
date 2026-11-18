@@ -67,6 +67,17 @@ Google is looking for an **exact match** of the redirect URL being sent to it by
 * You CAN NOT use a non-public top level domain such as `.dev` or `.web`. The only local testing option allowed by Google is `localhost`.
 * Your site MUST NOT convert these callback URLs to SEF URLs. The plugin itself is designed to never do that but some overzealous SEF / SEO plugins may end up doing that. If you get a message from Google about the callback URL not being allowed try disabling all SEO / SEF plugins on your site. If that helped please ask its developer to add an exception for com_ajax URLs (URLs to com_ajax must NEVER be translated to SEF format).
 
+## Server firewalls blocking the Google login response
+
+When Google sends the user back to your site, the URL always includes a `scope` parameter listing what the user agreed to share, for example `scope=email profile https://www.googleapis.com/auth/userinfo.profile openid`. Some hosts run a server-level firewall (usually mod_security with the OWASP Core Rule Set) which mistakes the `.profile` part for an attempt to read a server configuration file called `.profile`, and blocks the request with a "403 Forbidden" error.
+
+You may never see that 403 error. On some hosts the error page is handed over to Joomla, which goes on to handle the login anyway. Depending on your version of Social Login, the visible symptoms are:
+
+* Linking a Google account from your site's backend takes you to the frontend of your site with the message "The social network login failed. Please try logging in again." Social Login 4.11.1 and later work around this.
+* After a few Google logins, your host's firewall may block the IP address of the user who was logging in. This can happen with any version of Social Login; it can only be fixed by your host.
+
+If you see either of these, ask your host to check their mod_security logs for blocked requests to `index.php?option=com_ajax&group=sociallogin&plugin=google` and to add an exception for that rule on your site. Please do not ask us to remove the `.profile` part: it's added by Google, not by our software.
+
 # Plugin options
 
 **Google Client ID**
